@@ -70,8 +70,8 @@ Abhishek Sir. I will ask him for guidance on projects and career direction, and 
 
 ## Key Milestones
 - **End of Sem 1:** GitHub profile live, HackerRank Python Basic cert, 1 lab repo
-- **End of Sem 2:** 50 LeetCode Easy solved, 1 DSA project, Python OOP confident
-- **End of Sem 3:** Full web presence, SQL cert, 1 database project
-- **End of Sem 4:** First internship application sent, AWS cert, 1 full-stack project
+- **End of Sem 2:** 50 LeetCode Easy solved, 1 DSA project (C++), React site done, internship search started
+- **End of Sem 3:** Summer Internship-I done, HackerRank SQL badge, 1 database project
+- **End of Sem 4:** Internship-II applications sent, AWS cert, 1 full-stack project
 - **End of Sem 5:** Internship complete, 2 specialisation projects, portfolio polished
 - **End of Sem 6:** Placement secured or strong offers in hand
